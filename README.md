@@ -48,7 +48,7 @@ Estou migrando para a área de tecnologia combinando **visão de produto** com *
 | 🅿️ **Onde Estacionei?** | App de geolocalização que salva onde o carro foi estacionado e traça a rota de volta | `MIT App Inventor` |
 | 🍝 **Canolli Vianna** | Site multi-páginas de restaurante | `HTML5` `CSS3` |
 | ☕ **[pwi-luiz.feria2026](https://github.com/luizferia345/pwi-luiz.feria2026)** | Exercícios e atividades da ETEC | `Java` |
-
+| ☕ **[tv-aberta-sp](https://github.com/luizferia345/tv-aberta-sp)** | `PHP (PDO)` `MySQL` | `Java` |`HTML5` `CSS3` |
 ---
 
 ## 🛠️ Tecnologias e ferramentas
